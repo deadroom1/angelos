@@ -1,0 +1,6 @@
+[RGS:USER]
+username=user
+home=/USER
+
+[RGS:UI_OVERRIDES]
+; For example: theme=NUMBER, font_scale=NUMBER
